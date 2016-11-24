@@ -3,6 +3,16 @@
 
 This is a reboot of [Aether3D](http://twiren.kapsi.fi/aether3d.html) game engine. API Documentation: http://twiren.kapsi.fi/doc_v0.5.5/html/
 
+## Importing meshes
+
+There is a converter for FBX and OBJ meshes in Tools. Once they have been built, they can be used in command line like follows:
+
+`convert_obj 0 mesh.obj` produces mesh.ae3d with vertex format containing a position, texcoord, normal, tangent and color.
+
+`convert_obj 1 mesh.obj` produces mesh.ae3d with vertex format containing a position, texcoord and normal.
+
+Blender exporter is in Tools/io_export_aether3d.py. Install it into Blender and it's in export menu.
+
 ## Loading shaders
 
 `    Shader shader;`
