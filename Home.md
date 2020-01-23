@@ -1,7 +1,7 @@
 # Aether3D Game Engine
 ### by [Timo Wiren](http://twiren.kapsi.fi)
 
-This is a reboot of [Aether3D](http://twiren.kapsi.fi/aether3d.html) game engine. API Documentation: http://twiren.kapsi.fi/doc_v0.7.8/html/
+This is a reboot of [Aether3D](http://twiren.kapsi.fi/aether3d.html) game engine. API Documentation: http://twiren.kapsi.fi/doc_v0.8.1/html/
 
 ## Importing meshes
 
@@ -16,6 +16,10 @@ Blender exporter is in Tools/io_export_aether3d.py. Install it into Blender and 
 ## Animation
 
 Aether3D supports skinned animation from .fbx files. It's sampled at 24 FPS.
+
+## Textures
+
+Supported compressed formats: PVRv2, PVRv3, BC1, BC3, BC4 and BC5.
 
 ## Loading shaders
 
