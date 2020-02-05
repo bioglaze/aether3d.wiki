@@ -13,6 +13,12 @@ There is a converter for FBX and OBJ meshes in Tools. Once they have been built,
 
 Blender exporter is in Tools/io_export_aether3d.py. Install it into Blender and it's in export menu.
 
+## Tangent-Space Convention
+
+- MikkTSpace
+- OpenGL Y+
+- Tangent-space computed in pixel shader
+
 ## Animation
 
 Aether3D supports skinned animation from .fbx files. It's sampled at 24 FPS.
