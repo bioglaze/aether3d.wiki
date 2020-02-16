@@ -25,7 +25,7 @@ Aether3D supports skinned animation from .fbx files. It's sampled at 24 FPS.
 
 ## Textures
 
-Supported compressed formats: PVRv2, PVRv3, BC1, BC3, BC4 and BC5.
+Supported compressed formats: PVRv2, PVRv3, BC1, BC2, BC3, BC4 and BC5.
 
 ## Loading shaders
 
