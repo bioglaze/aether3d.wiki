@@ -11,6 +11,8 @@ There is a converter for FBX and OBJ meshes in Tools. Once they have been built,
 
 `convert_obj 1 mesh.obj` produces mesh.ae3d with vertex format containing a position, texcoord and normal.
 
+When exporting FBX from Blender, set the scale to 0.01.
+
 Blender exporter is in Tools/io_export_aether3d.py. Install it into Blender and it's in export menu.
 
 ## Tangent-Space Convention
