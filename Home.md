@@ -27,7 +27,11 @@ Aether3D supports skinned animation from .fbx files. It's sampled at 24 FPS.
 
 ## Textures
 
-Supported compressed formats: PVRv2, PVRv3, BC1, BC2, BC3, BC4 and BC5.
+Supported compressed formats: PVRv2, PVRv3, ASTC, BC1, BC2, BC3, BC4 and BC5.
+
+To generate a compatible ASTC texture, here's an example command:
+
+`/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/texturetool -e ASTC -f KTX -o ~/output.ktx ~/Documents/src/aether3d_build/Samples/glider.png`
 
 ## Loading shaders
 
