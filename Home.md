@@ -15,6 +15,22 @@ When exporting FBX from Blender, set the scale to 0.01.
 
 Blender exporter is in Tools/io_export_aether3d.py. Install it into Blender and it's in export menu.
 
+## Importing .obj and its materials to a .ae3d mesh file and .scene file:
+
+1. `./convert_obj 0 object.obj`
+1. `./read_mtl object.mtl > file.scene`
+2. `./read_mtl object.obj >> file.scene`
+3. Paste the following to the end of file.scene:
+
+```
+gameobject
+name myobject
+transform
+position 0 0 0
+meshrenderer
+meshpath object.ae3d
+```
+
 ## Tangent-Space Convention
 
 - MikkTSpace
